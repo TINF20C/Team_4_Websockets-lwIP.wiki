@@ -11,61 +11,61 @@
 
 #
 
-**[1.Introduction](#_Toc87292838)**
+- [1. Introduction](#_Toc87292838)
 
-[1.1.Glossar](#_Toc87292839)
+   - [1.1. Glossar](#_Toc87292839)
 
-**[2. System Overview](#_Toc87292840)**
+- [2. System Overview](#_Toc87292840)
 
-[2.1.System Environment](#_Toc87292841)
+  - [2.1. System Environment](#_Toc87292841)
 
-[2.2.Software Environment](#_Toc87292842)
+  - [2.2. Software Environment](#_Toc87292842)
 
-[2.3.Quality Goals](#_Toc87292843)
+  - [2.3.Quality Goals](#_Toc87292843)
 
-[2.3.1.Usability](#_Toc87292844)
+    - [2.3.1. Usability](#_Toc87292844)
 
-[2.3.2.Maintainability](#_Toc87292845)
+    - [2.3.2. Maintainability](#_Toc87292845)
 
-[2.3.3.Portability](#_Toc87292846)
+    - [2.3.3. Portability](#_Toc87292846)
 
-[2.3.4.Bug Fixing](#_Toc87292847)
+    - [2.3.4. Bug Fixing](#_Toc87292847)
 
-[2.4.Quality Concept](#_Toc87292848)
+    - [2.4. Quality Concept](#_Toc87292848)
 
-[2.4.1.Usability concept](#_Toc87292849)
+    - [2.4.1. Usability concept](#_Toc87292849)
 
-[2.4.2.Code Quality](#_Toc87292850)
+    - [2.4.2.Code Quality](#_Toc87292850)
 
-**[3. Architectural Concept](#_Toc87292851)**
+- [3. Architectural Concept](#_Toc87292851)
 
-[3.1.Architectural Model](#_Toc87292852)
+  - [3.1.Architectural Model](#_Toc87292852)
 
-**[4. Systemdesign ](#_Toc87292853)**
+- [4. Systemdesign](#_Toc87292853)
 
-[4.1.\&lt;MOD.001\&gt;: HTTP-Server](#_Toc87292854)
+  - [4.1.\<MOD.001\>: HTTP-Server](#_Toc87292854)
 
-[4.2.\&lt;MOD.002\&gt;: Graphical User Interface](#_Toc87292855)
+  - [4.2.\<MOD.002\>: Graphical User Interface](#_Toc87292855)
 
-**[5. Technical Concepts](#_Toc87292856)**
+- [5. Technical Concepts](#_Toc87292856)
 
-[5.1.User Interface](#_Toc87292857)
+  - [5.1. User Interface](#_Toc87292857)
 
-[5.2.Ergonomics](#_Toc87292858)
+  - [5.2. Ergonomics](#_Toc87292858)
 
-[5.3.Deployment](#_Toc87292859)
+  - [5.3. Deployment](#_Toc87292859)
 
-[5.4.Exception Handling](#_Toc87292860)
+  - [5.4. Exception Handling](#_Toc87292860)
 
-[5.5.Internationalisation](#_Toc87292861)
+  - [5.5. Internationalisation](#_Toc87292861)
 
-[5.6.Testability](#_Toc87292862)
+  - [5.6. Testability](#_Toc87292862)
 
-[5.7.Availability](#_Toc87292863)
+  - [5.7. Availability](#_Toc87292863)
 
-**[6.Figures ](#_Toc87292864)**
+- [6. Figures ](#_Toc87292864)
 
-**[7. References ](#_Toc87292865)**
+- [7. References ](#_Toc87292865)
 
 # 1.Introduction <a name="_Toc87292838"></a>
 
@@ -211,56 +211,35 @@ TCP/IP used to run over http version 1.0. In the meantime, http version 2.0 has 
 | **Feature** | **http 1.0** | **http 2.0** |
 | --- | --- | --- |
 | **Datastream** | Multiple TCP connections are opened for different page elements (JS, CSS, image files). | A TCP connection is opened over which several page elements can be transferred in parallel. |
-| --- | --- | --- |
-|
- |
- |
- |
-| **compression** | Data is transmitted uncompressed. | Data is compressed into binary code and then transmitted. |
-|
-**prioritization** |
-Data packages are not prioritized. |
-Data packages are prioritized. |
+| **Compression** | Data is transmitted uncompressed. | Data is compressed into binary code and then transmitted. |
+| **prioritization** | Data packages are not prioritized. | Data packages are prioritized. |
 
 _Table 1. Comparisson between http version 1.0 and 2.0._
 
 # 4.Systemdesign <a name="_Toc87292853"></a>
 
-## 4.1.\&lt;MOD.001\&gt;: HTTP-Server <a name="_Toc87292854"></a>
+## 4.1.\<MOD.001\>: HTTP-Server <a name="_Toc87292854"></a>
 
 This module spwcifies the simple HTTP server which is offered by lwIP.
 
-| **\&lt;MOD.002\&gt;** | HTTP Server |
+| **\<MOD.002\>** | HTTP Server |
 | --- | --- |
 | **System requirements covered:** | /F40/ |
-| **Service:** |
- |
-| **Interfaces:** |
-- WebSockets
- |
-| **External Data:** |
-- User request
- |
+| **Service:** | |
+| **Interfaces:** |- WebSockets |
+| **External Data:** | - User request |
 | **Storage location:** | GitHub link! |
 
-## 4.2.\&lt;MOD.002\&gt;: Graphical User Interface <a name="_Toc87292855"></a>
+## 4.2.\<MOD.002\>: Graphical User Interface <a name="_Toc87292855"></a>
 
 This module specifies and implements the graphical user interface and manages all possible in- and outputs.
 
-| **\&lt;MOD.002\&gt;** | Graphical User Interface |
+| **\<MOD.002\>** | Graphical User Interface |
 | --- | --- |
 | **System requirements covered:** | /NF30/ |
-| **Service:** |
-- Display a graphical interface to the user
-- Handle user input
-- Display exceptions, errors and warnings
- |
-| **Interfaces:** |
-- User input
- |
-| **External Data:** |
-- Output http-Server
- |
+| **Service:** |<ul><li>Display a graphical interface to the user</li><li>Handle user input</li><li>Display exceptions, errors and warnings</li></ul> |
+| **Interfaces:** | - User input |
+| **External Data:** | - Output http-Server |
 | **Storage location:** | GitHub link! |
 
 # 5.Technical Concepts <a name="_Toc87292856"></a>
@@ -309,8 +288,4 @@ The program and code can be cloned via GitHub.
 
 ![Shape3](RackMultipart20211108-4-1g6dxjm_html_915038d9428841b3.gif)
 
-14
-
  ![](RackMultipart20211108-4-1g6dxjm_html_5980b13cdea34dae.gif)
-
-SAS Websockets im LwIP HTTP Server | TINF20C | Team 5 | 02/11/2021
