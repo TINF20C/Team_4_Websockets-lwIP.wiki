@@ -24,7 +24,7 @@
 | 0.2 | 02.11.2021 | Maximilian Meier | Added Goals and Use Case created |
 | 0.3 | 03.11.2021 | Maximilian Meier | Added NF- and F-Requirements and Bug Fixes |
 
-# 1.Goal
+## 1. Goal <a name="goal"></a>
 
 The goal of this project is to address the architectural deficiencies of patch &quot;#9525 (httpd: add websocket support)&quot; [1]in coordination with the project community. This experimental base is to be improved and brought through the approval process in the open-source project.
 
