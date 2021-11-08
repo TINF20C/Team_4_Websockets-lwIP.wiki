@@ -192,7 +192,7 @@ The top most layer is the application layer. This is where process-to-process da
 
 ![](RackMultipart20211108-4-1g6dxjm_html_e32e9df5e41af758.png)
 
-_Abbildung 1. Aufbau von TCP/IP [5]_
+_Abbildung 1. Structure of TCP/IP [5]_
 
 Also lwIP offers a simple HTTP-server, but there is currently no WebSocket support. Websockets is is a full-duplex technology that makes it possible to establish an interactive communication session between the user&#39;s browser and the server. With this API you can send messages to the server and receive event-driven responses without having to query the server for the response [6].
 
@@ -276,16 +276,16 @@ The program and code can be cloned via GitHub.
 
 [Figure 1. WebSocket Protocol. 8](#_Toc87287401)
 
-# 7.References <a name="_Toc87292865"></a>
+[Figure 2: Communication between client and HTTP server 6](https://dhbwstg-my.sharepoint.com/personal/inf20074_lehre_dhbw-stuttgart_de/Documents/3.%20Semester/SE1/TINF20C_SAS_Team_4_v0.4.docx#_Toc87307559)
 
-| [1] | „lwIP - A Lightweight TCP/IP stack - Patches: patch #9525, httpd: add Websocket support [Savannah],&quot; 15 September 2021. [Online]. Available: https://savannah.nognu.org/patch/?9525. |
+[Figure 3. WebSocket Protocol. 7](#_Toc87307560)
+
+# 7.References <a name="_Toc87292865"></a>
+| | |
 | --- | --- |
+| [1] | „lwIP - A Lightweight TCP/IP stack - Patches: patch #9525, httpd: add Websocket support [Savannah],&quot; 15 September 2021. [Online]. Available: https://savannah.nognu.org/patch/?9525. |
 | [2] | R. C. Martin, „Clean Code: A Handbook of Agile Software Craftsmanship,&quot; Prentice Hall, 2008. |
 | [3] | [Online]. Available: https://lwip.fandom.com/wiki/LwIP\_Wiki. [Zugriff am 24 September 2021]. |
 | [4] | „Elektronik Kompendium,&quot; [Online]. Available: https://www.elektronik-kompendium.de/sites/net/0606251.htm. [Zugriff am 08 October 2021]. |
 | [5] | „Wikipedia,&quot; [Online]. Available: https://en.wikipedia.org/wiki/File:UDP\_encapsulation.svg. [Zugriff am 08 October 2021]. |
 | [6] | „MDN Web Docs mozilla,&quot; [Online]. Available: https://developer.mozilla.org/de/docs/Web/API/WebSockets\_API. [Zugriff am 03 November 2021]. |
-
-![Shape3](RackMultipart20211108-4-1g6dxjm_html_915038d9428841b3.gif)
-
- ![](RackMultipart20211108-4-1g6dxjm_html_5980b13cdea34dae.gif)
