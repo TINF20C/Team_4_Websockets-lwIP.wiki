@@ -113,4 +113,3 @@ From a hardware point of view lwIP requires no more than tens of kilobytes of fr
 | [1] | „lwIP - A Lightweight TCP/IP stack - Patches: patch #9525, httpd: add Websocket support [Savannah],&quot; [Online]. Available: https://savannah.nognu.org/patch/?9525. [accessed 15 10 21]. |
 | --- | --- |
 | [2] | „lwIP wiki,“ [Online]. Available: https://lwip.fandom.com/wiki/LwIP_Wiki. [Zugriff am 07 11 2021]. |
-| --- | --- |
