@@ -15,8 +15,9 @@
     - [3.2 /F30/Writing of a GUI-based test client](#fr3)
     - [3.2 /F40/http Webserver for testing purposes ](#fr4)
   - [4. Bug Fixes](#bugfixes)
-  - [5. Enhancements](#enhancements)
-  - [6. References](#references)
+  - [5. Product data](#pd)
+  - [6. Enhancements](#enhancements)
+  - [7. References](#references)
 
 | **Version** | **Date** | **Author** | **Comment** |
 | --- | --- | --- | --- |
@@ -99,19 +100,17 @@ For demonstration and testing purposes a test client shall be designed and build
 
 A http webserver may have to be implemented to enable testing of WebSocket functions and behaviour.
 
-# 5.Product data
+# 5.Product data <a name="pd"></a>
 
 From a hardware point of view lwIP requires no more than tens of kilobytes of free RAM and roughly 40 kilobytes of code ROM. [2]It&#39;s small size and memory usage is the main feature of the software and code has to be written accordingly to ensure this remains true.
 
-# 6.Bug fixes
+# 6.Bug fixes <a name="bugfixes"></a>
 
-# 7.Enhancements
+# 7.Enhancements <a name="enhancements"></a>
 
-# 8.References
+# 8.References <a name="references"></a>
 
 | [1] | „lwIP - A Lightweight TCP/IP stack - Patches: patch #9525, httpd: add Websocket support [Savannah],&quot; [Online]. Available: https://savannah.nognu.org/patch/?9525. [accessed 15 10 21]. |
 | --- | --- |
-
-![Shape1](RackMultipart20211108-4-1h3lwlr_html_a3eb0db50bc0efb5.gif)
-
- ![](RackMultipart20211108-4-1h3lwlr_html_5980b13cdea34dae.gif)SRS – Websockets lwIP | TINF20C | Team 4 | 08/11/2021
+| [2] | „lwIP wiki,“ [Online]. Available: https://lwip.fandom.com/wiki/LwIP_Wiki. [Zugriff am 07 11 2021]. |
+| --- | --- |
