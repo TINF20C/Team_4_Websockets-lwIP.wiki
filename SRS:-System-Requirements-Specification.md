@@ -1,35 +1,3 @@
-# **System Requirements Specification**
-
-
-Author: Maximilian Meier
-#
-
-(TINF20C, SWE I Praxisprojekt 2021/2021)
-
-_Project: Websockets in LwIP HTTP Server_
-
-_Customer:Rentschler &amp; Holder_
-
-_Rotebühlplatz 41_
-
-_70178 Stuttgart_
-
-_Supplier:_ Team 4(Laura Reeken,
-
-Benjamin Esenwein,
-
-Yannis Plaschko,
-
-Maximilian Meier,
-
-Lucas Kaczynski,
-
-Isabel Schwalm)
-
-Rotebühlplatz 41
-
-70178 Stuttgart
-
 | **Version** | **Date** | **Author** | **Comment** |
 | --- | --- | --- | --- |
 | 0.1 | 26.10.2021 | Maximilian Meier | created |
