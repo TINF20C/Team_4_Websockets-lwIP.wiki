@@ -1,49 +1,37 @@
+# Table of contents
+> - [1. Goal](#intro)
+> - [2. Use Case](#uc)
+>    - [2.1 <UC.001>](#uc1)
+>    - [2.1 <UC.001>](#uc2)
+> - [3. Non-functional Requirements](#nfr)
+>       - [3.1 /NF10/Keeping additional code to a minimum](#nfr1)
+>       - [3.1 /NF20/Efficient Code](#nfr2)
+>       - [3.1 /NF30/Intuitive GUI for Test-Client](#nfr3)
+>       - [3.1 /NF40/Pass the Approval Process](#nfr4)
+>       - [3.1 /NF50/Executable Program](#nfr5)
+>     - [3.2 Functional Requirements](#fr)
+>       - [3.2.1 /F10/Load Application Home](#fr1)
+>       - [3.2.2 /F20/Get Location of current device](#fr2)
+>       - [3.2.3 /F30/Get postal location of current deivce](#fr3)
+>       - [3.2.4 /F40/Get geographical location of current device](#fr4)
+>       - [3.2.5 /F50/Get location of another device](#fr5)
+>       - [3.2.6 /F60/Get postal location of another deivce](#fr6)
+>       - [3.2.7 /F70/Get geographical location of another device](#fr7)
+>       - [3.2.8 /F80/View userdocumenation](#fr8)
+>  - [4. Bug Fixes](#bugfixes)
+>  - [5. Enhancements](#enhancements)
+>  - [6. References](#references)
 | **Version** | **Date** | **Author** | **Comment** |
 | --- | --- | --- | --- |
 | 0.1 | 26.10.2021 | Maximilian Meier | created |
 | 0.2 | 02.11.2021 | Maximilian Meier | Added Goals and Use Case created |
 | 0.3 | 03.11.2021 | Maximilian Meier | Added NF- and F-Requirements and Bug Fixes |
-|
- |
- |
- |
- |
-
-**CONTENTS**
-
-**1.Goal 3**
-
-**2.Use Case 4**
-
-2.1.\&lt;UC.001\&gt; 4
-
-2.2.\&lt;UC.002\&gt; 4
-
-**3.Non-functional requirements 5**
-
-3.1./NF10/Keeping additional code to a minimum 5
-
-3.2./NF20/Efficient Code 5
-
-3.3./NF30/Intuitive GUI for Test-Client 5
-
-**4.Functional Requirements 6**
-
-4.1./F10/Extra function for base64 encoding 6
-
-4.2./F20/Implementation of WebSocket API 6
-
-4.3./F30/Writing of a GUI-based test client 6
-
-**5.Bug fixes 7**
-
-**6.References 8**
 
 # 1.Goal
 
 The goal of this project is to address the architectural deficiencies of patch &quot;#9525 (httpd: add websocket support)&quot; [1]in coordination with the project community. This experimental base is to be improved and brought through the approval process in the open-source project.
 
-F ![Shape2](RackMultipart20211108-4-1h3lwlr_html_aed54e4284977fb7.gif) urthermore, a demo server is to be designed and implemented in a virtual environment under Windows.
+Furthermore, a demo server is to be designed and implemented in a virtual environment under Windows.
 
 For demonstration and testing purposes of the features, a GUI-based test client shall be designed and implemented.
 
