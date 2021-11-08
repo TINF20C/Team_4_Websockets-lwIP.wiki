@@ -27,7 +27,7 @@
 
 # 1. Goal <a name="goal"></a>
 
-The goal of this project is to address the architectural deficiencies of patch &quot;#9525 (httpd: add websocket support)&quot; [1]in coordination with the project community. This experimental base is to be improved and brought through the approval process in the open-source project.
+The goal of this project is to address the architectural deficiencies of patch &quot;#9525 (httpd: add websocket support)&quot;[1] in coordination with the project community. This experimental base is to be improved and brought through the approval process in the open-source project.
 
 Furthermore, a demo server is to be designed and implemented in a virtual environment under Windows.
 
@@ -85,7 +85,7 @@ At the end of the project it should be possible to use lwIP with patch #9525 as 
 
 ## 4.1. /F10/Extra function for base64 encoding <a name="fr1"><a>
 
-The code for base64 encoding should become its own function. This is due to the fact that it is used multiple times throughout the Project and implementing it each time is unnecessary and space consuming for a Program specifically designed to be light weight. Or in other words it is supposed to take up as little space and processing power as possible.
+The code for base64 encoding should become its own function. This is due to the fact that it is used multiple times throughout the Project and implementing it each time is unnecessary and space consuming for a Program specifically designed to be light weight. Or in other words it is supposed to take up as little space and processing power as possible[1].
 
 ## 4.2. /F20/Implementation of WebSocket API <a name="fr2"><a>
 
@@ -102,7 +102,7 @@ A http webserver may have to be implemented to enable testing of WebSocket funct
 
 # 5. Product data <a name="pd"></a>
 
-From a hardware point of view lwIP requires no more than tens of kilobytes of free RAM and roughly 40 kilobytes of code ROM. [2]It&#39;s small size and memory usage is the main feature of the software and code has to be written accordingly to ensure this remains true.
+From a hardware point of view lwIP requires no more than tens of kilobytes of free RAM and roughly 40 kilobytes of code ROM[2]. It&#39;s small size and memory usage is the main feature of the software and code has to be written accordingly to ensure this remains true.
 
 # 6. Bug fixes <a name="bugfixes"></a>
 
@@ -110,6 +110,6 @@ From a hardware point of view lwIP requires no more than tens of kilobytes of fr
 
 # 8. References <a name="references"></a>
 
-| [1] | „lwIP - A Lightweight TCP/IP stack - Patches: patch #9525, httpd: add Websocket support [Savannah],&quot; [Online]. Available: https://savannah.nognu.org/patch/?9525. [accessed 15 10 21]. |
+| [1] | „lwIP - A Lightweight TCP/IP stack - Patches: patch #9525, httpd: add Websocket support [Savannah],&quot; [Online]. Available: https://savannah.nognu.org/patch/?9525. [accessed 15.10.21]. |
 | --- | --- |
-| [2] | „lwIP wiki,“ [Online]. Available: https://lwip.fandom.com/wiki/LwIP_Wiki. [Zugriff am 07 11 2021]. |
+| [2] | „lwIP wiki,“ [Online]. Available: https://lwip.fandom.com/wiki/LwIP_Wiki. [Zugriff am 07.11.2021]. |
