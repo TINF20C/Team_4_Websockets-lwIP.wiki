@@ -190,19 +190,19 @@ Located above the internet layer is the transport layer. This is where the host-
 
 The top most layer is the application layer. This is where process-to-process data exchange for applications takes place. Applications can exchange information through already established connections in the lower layers. The Hypertext Transfer Protocol (HTTP) and the File Transfer Protocol (FTP), for example, run via the application layer [4].
 
-![](RackMultipart20211108-4-1g6dxjm_html_e32e9df5e41af758.png)
+![Structure of TCP/IP](https://user-images.githubusercontent.com/75860446/140885037-7dda12a9-4146-4c3c-b464-7a5c3659e6da.png)
 
 _Abbildung 1. Structure of TCP/IP [5]_
 
 Also lwIP offers a simple HTTP-server, but there is currently no WebSocket support. Websockets is is a full-duplex technology that makes it possible to establish an interactive communication session between the user&#39;s browser and the server. With this API you can send messages to the server and receive event-driven responses without having to query the server for the response [6].
 
-![Shape2](RackMultipart20211108-4-1g6dxjm_html_ca85ddebbe120ae6.gif)
+![Kommunikation zwischen Client und HTTP-Server](https://user-images.githubusercontent.com/75860446/140885851-fd66c7b4-e75f-47e8-92dd-c4bd28bec67b.png)
 
 _Abbildung 2. Kommunikation zwischen Client und HTTP-Server_
 
 The connection between the server and the client remains open. Thus, the server can send information to the client without the client needing to request it.
 
-![](RackMultipart20211108-4-1g6dxjm_html_91a672c98ea2fc12.png)
+![WebSocket Protocol](https://user-images.githubusercontent.com/75860446/140885045-8336d912-7f81-4be4-b4ad-ea039d812f9c.png)
 
 _Figure 1. WebSocket Protocol._
 
