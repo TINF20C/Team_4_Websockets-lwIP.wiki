@@ -22,8 +22,7 @@
 | **Version** | **Date** | **Author** | **Comment** |
 | --- | --- | --- | --- |
 | 0.1 | 26.10.2021 | Maximilian Meier | created |
-| 0.2 | 02.11.2021 | Maximilian Meier | Added Goals and Use Case created |
-| 0.3 | 03.11.2021 | Maximilian Meier | Added NF- and F-Requirements and Bug Fixes |
+| 1.0 | 8.11.2021 | Maximilian Meier | Release Version |
 
 # 1. Goal <a name="goal"></a>
 
