@@ -64,7 +64,7 @@
 | 0.1 | 02.11.2021 | Isabel Schwalm | created |
 | 0.2 | 03.11.2021 | Isabel Schwalm | Filled Introduction, defined Quality goals, started Architectural concept |
 | 0.3 | 05.11.2021 | Isabel Schwalm | Update and modify Architectural concept, system and software environment |
-| 0.4 | 08.11.2021 | Isabel Schwalm | Filling System design and technical concepts, review |
+| 1.0 | 08.11.2021 | Isabel Schwalm | Filling System design and technical concepts, review |
 
 
 # 1.Introduction <a name="_Toc87292838"></a>
