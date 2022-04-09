@@ -19,7 +19,7 @@ Remove the version name from both the lwip and contrip folders.
 Your folder should now look like this:<br />
 ![Step 2 Overview 2](https://user-images.githubusercontent.com/72503373/162565011-0a1e322f-f09c-4bdd-9f4f-78fcfdcfead7.png)
 
-### 3. Install WnPCap
+### 3. Install WinPCap
 For lwIP to work under Windows, you need WinPcap (version 4.1.3). Download WinPcap for users.
 [WinPcap](https://www.winpcap.org/install/default.htm)
 There is an alternative solution called Npcap, but using Npcap requires additional configuration steps.
@@ -29,7 +29,7 @@ Unpack the file in a development directory.
 Your folder should look like this:<br />
 ![Step 3 Overview](https://user-images.githubusercontent.com/72503373/162565263-68c880f6-c864-4502-893b-2b7f17caca72.png)
 
-### 4. Set the environment variable "PCAP_DIR
+### 4. Set the environment variable "PCAP_DIR"
 In order for lwIP to use WinPcap, you must define an environment variable that points to your development directory, or to the directory where you placed the WinPcap Developer's Pack.
 
 Open the Windows search and enter Environment Variable. A window should open. Click in the window on the Environment Variables... field.
@@ -42,5 +42,30 @@ Give the environment variable the name PCAP_DIR and specify the path to your Wpd
 
 ![Step 4 Overview](https://user-images.githubusercontent.com/72503373/162566169-e64d5221-99f7-4206-a912-c81aac94a689.png)
 
+## Set up the development environment 
 
- 
+### 5. download Visual Studio Community
+In this tutorial we will use Visual Studio Community Edition. We recommend using Visual Studio if you want to work with lwIP. 
+[Visual Studio Community Edition](https://visualstudio.microsoft.com/de/vs/community/) (2015 is officially supported, but 2022 version will also work).
+
+When installing Visual Studio using the installer, there is no need to select "Workload". All required files are downloaded by opening the solutions in step 6.
+
+## 6. open the Solution
+Open the Solution in the contrib/ports/win32/msvc/lwipTest.sln folder.
+The solution will then import the following projects into the development environment:
+* lwIP
+* lwIP pcapif
+* lwIP_test
+* makefsdata
+
+Visual Studio should warn you that additional files need to be downloaded in order to work with the contrib Solution.
+Install the C/C++ runtime. After the installation is finished, the solution should be opened again.
+
+## 7. Retargeting the project
+In order for the opened project (lwipTest.sln) to compile successfully, the project must be realigned. 
+
+To do this, right-click on the solution and select Retarget Projects. <br />
+![Step 7 Overview](https://user-images.githubusercontent.com/72503373/162566919-05087a51-d3cc-422f-a8ef-d76c0aa66fa8.png)
+
+Then select the Windows SDK version 10.0. All projects in the solution should then be raised from SDK version 7 to SDK version 10.
+
