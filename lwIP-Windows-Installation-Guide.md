@@ -97,7 +97,7 @@ For this step the files "lwipopts.h" and "lwipcfg.h" are needed. The latter is a
 
 These files are in the folder "example_app".
 
-**It is recommended to use the computer on which the lwIP project is to be developed via LAN. lwIP does not have WLAN drivers. However, these can be developed by the user.**
+**It is recommended to use the computer on which the lwIP project is to be developed via LAN. lwIP does not have WIFI drivers. However, these can be developed by the user.**
 
 ### 11. adjust the relevant files
 In order to run and debug lwip under Windows, the network settings must be changed, because the network card cannot send checksums or sends incorrect checksums, which affect the use of lwip. 
