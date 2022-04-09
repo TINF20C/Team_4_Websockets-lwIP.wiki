@@ -50,7 +50,7 @@ In this tutorial we will use Visual Studio Community Edition. We recommend using
 
 When installing Visual Studio using the installer, there is no need to select "Workload". All required files are downloaded by opening the solutions in step 6.
 
-## 6. Open the Solution
+### 6. Open the Solution
 Open the Solution in the contrib/ports/win32/msvc/lwipTest.sln folder.
 The solution will then import the following projects into the development environment:
 * lwIP
@@ -61,7 +61,7 @@ The solution will then import the following projects into the development enviro
 Visual Studio should warn you that additional files need to be downloaded in order to work with the contrib Solution.
 Install the C/C++ runtime. After the installation is finished, the solution should be opened again.
 
-## 7. Retargeting the project
+### 7. Retargeting the project
 In order for the opened project (lwipTest.sln) to compile successfully, the project must be retargeted. 
 
 To do this, right-click on the solution and select Retarget Projects. <br />
@@ -69,25 +69,59 @@ To do this, right-click on the solution and select Retarget Projects. <br />
 
 Then select the Windows SDK version 10.0. All projects in the solution should then be raised from SDK version 7 to SDK version 10.
 
-## 8. Do not treat warnings as errors
+### 8. Do not treat warnings as errors
 The project will compile successfully only if warnings from compiler are not treated as errors.
 
 Repeat the steps below for all four projects in the solution.
 
-* Go to a project with the mouse and right click.
-* Then select Properties. <br />
-![Step 8 Overview](https://user-images.githubusercontent.com/72503373/162567449-1bc23b9b-8aad-4a19-bac7-1b841ca4078d.png)
-* A window will open. In this window, navigate to the "C/C++" section in the left tree. 
-* Then select No for Treat Warnings As Errors. <br />
-![Step 8 Overview 2](https://user-images.githubusercontent.com/72503373/162567483-489bfec4-1ffb-45ef-ae8f-33d7fc6cb26c.png)
-* The entry Warning Level should be set to /Wall. This helps when debugging.
-* Accept the settings with Ok.
-![Step 8 Overview 3](https://user-images.githubusercontent.com/72503373/162567498-05aebc52-8cbe-4497-9e09-24acddf8df60.png)
+Go to a project with the mouse and right click.
+Then select Properties. <br />
+![Step 8 Overview](https://user-images.githubusercontent.com/72503373/162567449-1bc23b9b-8aad-4a19-bac7-1b841ca4078d.png) <br />
+A window will open. In this window, navigate to the "C/C++" section in the left tree. <br />
+Then select No for Treat Warnings As Errors. <br />
+![Step 8 Overview 2](https://user-images.githubusercontent.com/72503373/162567483-489bfec4-1ffb-45ef-ae8f-33d7fc6cb26c.png) <br />
+The entry Warning Level should be set to /Wall. This helps when debugging. <br />
+Accept the settings with Ok. <br />
+![Step 8 Overview 3](https://user-images.githubusercontent.com/72503373/162567498-05aebc52-8cbe-4497-9e09-24acddf8df60.png) <br />
 
-## 9. Rebuild the solution
+### 9. Rebuild the solution
 In order for your changes to take effect, you must rebuild the solution. Right-click on the solution and select Rebuild Solution. <br />
 ![Setp 9 Overview](https://user-images.githubusercontent.com/72503373/162567625-92c45801-4b14-4e87-bf82-8cba6fcc5bf9.png)
 
 If the Rebuild Solution fails, step 8 must be repeated for all projects of the Unittest Solution "lwIP_unittests". Open the solution in the folder /contrib/ports/win32/msvc/lwIP_unittests.sln and follow the process described in step 8.
 
 # Configuration of the network settings for lwIP
+
+### 10. Locate the relavant files
+For this step the files "lwipopts.h" and "lwipcfg.h" are needed. The latter is available as "lwipcfg.h.example" in the "lwip" project and should be duplicated and then renamed.
+
+These files are in the folder "example_app".
+
+**It is recommended to use the computer on which the lwIP project is to be developed via LAN. lwIP does not have WLAN drivers. However, these can be developed by the user.**
+
+### 11. adjust the relevant files
+In order to run and debug lwip under Windows, the network settings must be changed, because the network card cannot send checksums or sends incorrect checksums, which affect the use of lwip. 
+
+For this the following should be inserted in the file "lwipopts.h" under the line 244: 
+
+/* --------- Disable Checksum -----------*/ 
+
+#define CHECKSUM_CHECK_IP 0 
+
+#define CHECKSUM_CHECK_UDP 0 
+
+#define CHECKSUM_CHECK_TCP 0 
+
+#define CHECKSUM_CHECK_ICMP 0 
+
+Now only the IP configuration is missing. For this the file "lwipcfg.h" is needed. This can be found in the same directory as "lwipopts.h". 
+
+* The line #define PACKET_LIB_ADAPTER_NR contains the ID of the network adapter. This ID can be set later. 
+
+* Furthermore DHCP and AUTOIP should be activated. This way lwip will automatically request the necessary information regarding IP address, gateway and netmask from the developer computer's network. <br />
+ #define USE_DHCP 1 <br />
+ #define USE_AUTOIP 1 
+
+* Alternatively, the options under b can also be deactivated, i.e. set to 0. Then IP address, gateway and netmask must be specified manually. 
+
+Now you should be able to use lwIP under Windows.
