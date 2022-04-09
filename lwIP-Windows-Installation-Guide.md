@@ -15,7 +15,7 @@ Create a folder for it under Windows. E.g. with the name lwIP-Project.
 Download the lwip and contrib files (version 2.1.0 from September 26, 2018) from the release repository. Unzip the two files in the folder you created in step 1. Your folder should now look like this:<br />
 ![Step 2 Overview](https://user-images.githubusercontent.com/72503373/162564977-65dda810-d9ee-4d76-9854-7a9ee748c701.png)
 
-Remove the version name from both the lwip and contrip folders.
+Remove the version name from both the lwip and contrib folders.
 Your folder should now look like this:<br />
 ![Step 2 Overview 2](https://user-images.githubusercontent.com/72503373/162565011-0a1e322f-f09c-4bdd-9f4f-78fcfdcfead7.png)
 
@@ -44,13 +44,13 @@ Give the environment variable the name PCAP_DIR and specify the path to your Wpd
 
 ## Set up the development environment 
 
-### 5. download Visual Studio Community
+### 5. Download Visual Studio Community
 In this tutorial we will use Visual Studio Community Edition. We recommend using Visual Studio if you want to work with lwIP. 
-[Visual Studio Community Edition](https://visualstudio.microsoft.com/de/vs/community/) (2015 is officially supported, but 2022 version will also work).
+[Visual Studio Community Edition](https://visualstudio.microsoft.com/de/vs/community/) (2015 is officially supported bylwIP, but the 2022 version will also work).
 
 When installing Visual Studio using the installer, there is no need to select "Workload". All required files are downloaded by opening the solutions in step 6.
 
-## 6. open the Solution
+## 6. Open the Solution
 Open the Solution in the contrib/ports/win32/msvc/lwipTest.sln folder.
 The solution will then import the following projects into the development environment:
 * lwIP
@@ -62,10 +62,32 @@ Visual Studio should warn you that additional files need to be downloaded in ord
 Install the C/C++ runtime. After the installation is finished, the solution should be opened again.
 
 ## 7. Retargeting the project
-In order for the opened project (lwipTest.sln) to compile successfully, the project must be realigned. 
+In order for the opened project (lwipTest.sln) to compile successfully, the project must be retargeted. 
 
 To do this, right-click on the solution and select Retarget Projects. <br />
 ![Step 7 Overview](https://user-images.githubusercontent.com/72503373/162566919-05087a51-d3cc-422f-a8ef-d76c0aa66fa8.png)
 
 Then select the Windows SDK version 10.0. All projects in the solution should then be raised from SDK version 7 to SDK version 10.
 
+## 8. Do not treat warnings as errors
+The project will compile successfully only if warnings from compiler are not treated as errors.
+
+Repeat the steps below for all four projects in the solution.
+
+* Go to a project with the mouse and right click.
+* Then select Properties. <br />
+![Step 8 Overview](https://user-images.githubusercontent.com/72503373/162567449-1bc23b9b-8aad-4a19-bac7-1b841ca4078d.png)
+* A window will open. In this window, navigate to the "C/C++" section in the left tree. 
+* Then select No for Treat Warnings As Errors. <br />
+![Step 8 Overview 2](https://user-images.githubusercontent.com/72503373/162567483-489bfec4-1ffb-45ef-ae8f-33d7fc6cb26c.png)
+* The entry Warning Level should be set to /Wall. This helps when debugging.
+* Accept the settings with Ok.
+![Step 8 Overview 3](https://user-images.githubusercontent.com/72503373/162567498-05aebc52-8cbe-4497-9e09-24acddf8df60.png)
+
+## 9. Rebuild the solution
+In order for your changes to take effect, you must rebuild the solution. Right-click on the solution and select Rebuild Solution. <br />
+![Setp 9 Overview](https://user-images.githubusercontent.com/72503373/162567625-92c45801-4b14-4e87-bf82-8cba6fcc5bf9.png)
+
+If the Rebuild Solution fails, step 8 must be repeated for all projects of the Unittest Solution "lwIP_unittests". Open the solution in the folder /contrib/ports/win32/msvc/lwIP_unittests.sln and follow the process described in step 8.
+
+# Configuration of the network settings for lwIP
