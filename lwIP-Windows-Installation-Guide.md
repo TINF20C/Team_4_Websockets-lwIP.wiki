@@ -90,7 +90,7 @@ In order for your changes to take effect, you must rebuild the solution. Right-c
 
 If the Rebuild Solution fails, step 8 must be repeated for all projects of the Unittest Solution "lwIP_unittests". Open the solution in the folder /contrib/ports/win32/msvc/lwIP_unittests.sln and follow the process described in step 8.
 
-# Configuration of the network settings for lwIP
+## Configuration of the network settings for lwIP
 
 ### 10. Locate the relavant files
 For this step the files "lwipopts.h" and "lwipcfg.h" are needed. The latter is available as "lwipcfg.h.example" in the "lwip" project and should be duplicated and then renamed.
