@@ -1,3 +1,5 @@
+Author: Lucas Kaczynski
+
 # Welcome to the lwIP Installationguide
 The following text describes the installation process of lwIP on Windows. It also describes basic errors that can occur during the installation and how to solve them.
 
