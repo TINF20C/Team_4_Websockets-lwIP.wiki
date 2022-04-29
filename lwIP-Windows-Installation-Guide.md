@@ -99,9 +99,9 @@ For this step the files "lwipopts.h" and "lwipcfg.h" are needed. The latter is a
 
 These files are in the folder "example_app".
 
-**It is recommended to use the computer on which the lwIP project is to be developed via LAN. lwIP does not have WIFI drivers. However, these can be developed by the user.**
+**It is recommended to connect the computer on which the lwIP project is to be developed via LAN. lwIP does not have WIFI drivers. However, these can be developed by the user.**
 
-### 11. adjust the relevant files
+### 11. Adjust the relevant files
 In order to run and debug lwip under Windows, the network settings must be changed, because the network card cannot send checksums or sends incorrect checksums, which affect the use of lwip. 
 
 For this the following should be inserted in the file "lwipopts.h" under the line 244: 
@@ -120,7 +120,7 @@ Now only the IP configuration is missing. For this the file "lwipcfg.h" is neede
 
 * The line #define PACKET_LIB_ADAPTER_NR contains the ID of the network adapter. This ID can be set later. 
 
-* Furthermore DHCP and AUTOIP should be activated. This way lwip will automatically request the necessary information regarding IP address, gateway and netmask from the developer computer's network. <br />
+* Furthermore DHCP and AUTOIP can be activated. This way lwip will automatically request the necessary information regarding IP address, gateway and netmask from the developer computer's network. <br />
  #define USE_DHCP 1 <br />
  #define USE_AUTOIP 1 
 
