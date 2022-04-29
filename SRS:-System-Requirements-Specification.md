@@ -2,7 +2,7 @@
  - [1. Goal](#goal)
  - [2. Use Case](#uc)
     - [2.1 <UC.001>](#uc1)
-    - [2.1 <UC.001>](#uc2)
+    - [2.1 <UC.002>](#uc2)
  - [3. Non-functional Requirements](#nfr)
     - [3.1 /NF10/Keeping additional code to a minimum](#nfr1)
     - [3.2 /NF20/Efficient Code](#nfr2)
