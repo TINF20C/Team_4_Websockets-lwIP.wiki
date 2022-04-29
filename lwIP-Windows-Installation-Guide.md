@@ -1,5 +1,3 @@
-Author: Lucas Kaczynski
-
 # Table of Contents
 
 - [Welcome to the lwIP Installationguide](#welcome)
