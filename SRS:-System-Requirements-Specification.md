@@ -19,6 +19,8 @@
   - [6. Enhancements](#enhancements)
   - [7. References](#references)
 
+# Changelog
+
 | **Version** | **Date** | **Author** | **Comment** |
 | --- | --- | --- | --- |
 | 0.1 | 26.10.2021 | Maximilian Meier | created |
