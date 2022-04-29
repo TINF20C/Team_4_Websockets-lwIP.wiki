@@ -1,8 +1,5 @@
 ## **Contents**
 
-
-#
-
 - [1. Introduction](#_Toc87292838)
 
    - [1.1. Glossar](#_Toc87292839)
@@ -58,6 +55,8 @@
 - [6. Figures ](#_Toc87292864)
 
 - [7. References ](#_Toc87292865)
+
+# Changelog
 
 | **Version** | **Date** | **Author** | **Comment** |
 | --- | --- | --- | --- |
