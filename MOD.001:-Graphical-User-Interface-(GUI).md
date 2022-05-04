@@ -1,74 +1,37 @@
 # **MOD WebSocket Server**
 
-Author: Yannis Plaschko
-
-(TINF20C, SWE I Praxisprojekt 2021/2022)
-
-Project:Websockets in a lwIP HTTP Server
-
-Customer:Rentschler &amp; Holder
-
-Rotebühlplatz 41
-
-70178 Stuttgart
-
-Supplier:Team 4:Laura Reeken, inf20051@lehre.dhbw-stuttgart.de
-
-Benjamin Esenwein, inf20074@lehre.dhbw-stuttgart.de
-
-Yannis Plaschko, inf20093@lehre.dhbw-stuttgart.de
-
-Maximilian Meier, inf20084@lehre.dhbw-stuttgart.de
-
-Lucas Kaczynski, inf20147@lehre.dhbw-stuttgart.de
-
-Isabel Schwalm, inf20085@lehre.dhbw-stuttgart.de
-
-Rotebühlplatz 41
-
-70178 Stuttgart
-
 | **Version** | **Date** | **Author** | **Comment** |
 | --- | --- | --- | --- |
 | 0.1 | 29.04.2021 | Yannis Plaschko | created |
 | 0.9 | 02.05.2021 | Yannis Plaschko | Filled in details |
 | 1.0 | 04.05.2022 | Yannis Plaschko | Finalized document |
 
-**CONTENTS**
+# Table of contents
+ - [1. Scope](#scope)
+ - [2. Abbreviations](#ab)
+    - [GUI – Graphical User Interface](#ab1)
+    - [API – application programming interface](#ab2)
+    - [lwIP – Lightweight IP](#ab3)
+ - [3. Module Requirements](#mr)
+    - [3.1 Demo Website](#dw)
+    - [3.2 Requirements](#r)
+    - [3.3 Module Context](#mc)
+  - [4. Analysis](#analysis)
+  - [5. Design](#d)
+  - [6. Implementation](#implementation)
+  - [7. Module Tests](#mt)
+    - [7.1 Module Testplan](#mt1)
+    - [7.2 Module Testreport](#mt2)
+  - [8. Summary](#su)
 
-**1.**** Scope 3**
-
-**2.**** Abkürzungen 3**
-
-**3.**** Module Requirements 3**
-
-**3.1 Demo Website 3**
-
-**3.2 Requirements 3**
-
-**3.3 Module Context 3**
-
-**4.**** Analysis 3**
-
-**5.**** Design 3**
-
-**6.**** Implementation 4**
-
-**7.**** Module Tests 5**
-
-**7.1 Module Testplan 5**
-
-**7.2. Module Testreport 5**
-
-**8.**** Summary 5**
 
 1.
-# **Scope**
+# 1. Scope<a name="scope"></a>
 
 This documentation discusses the Graphical User Interface of the lwIP Server to the test the functionality of the restful API.
 
 1.
-# **A**** bbreviations**
+# 1. Abbreviations<a name="ab"></a>
 
 - GUI – Graphical User Interface
 - API – application programming interface
