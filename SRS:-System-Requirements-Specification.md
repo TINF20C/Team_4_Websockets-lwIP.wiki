@@ -106,7 +106,11 @@ A http webserver may have to be implemented to enable testing of WebSocket funct
 From a hardware point of view lwIP requires no more than tens of kilobytes of free RAM and roughly 40 kilobytes of code ROM[2]. It&#39;s small size and memory usage is the main feature of the software and code has to be written accordingly to ensure this remains true.
 
 # 6. Bug fixes <a name="bugfixes"></a>
-[#1](../issues/10)
+[/BUG10/](../issues/10)
+[/BUG20/](../issues/11)
+[/BUG30/](../issues/12)
+[/BUG40/](../issues/14)
+[/BUG50/](../issues/15)
 
 # 7. Enhancements <a name="enhancements"></a>
 
