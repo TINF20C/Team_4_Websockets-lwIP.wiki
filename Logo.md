@@ -1,1 +1,0 @@
-![lwip_logo](https://static.wikia.nocookie.net/lwip/images/b/bc/Wiki.png/)
