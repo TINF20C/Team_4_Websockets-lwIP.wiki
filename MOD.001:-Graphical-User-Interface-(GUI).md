@@ -69,9 +69,9 @@ To test whether the Rest-API endpoint works and can return a correct JSON-Object
 The User Interface gets implemented with the httpserver-netcon.c file. Through this a high compatibility with the remaining lwIP code is achieved and further Improvements to the lwIP code base can be easier developed. The HTML Code is served using a static char array.
 ```
 
-staticconstchar http\_html\_hdr[] = &quot;HTTP/1.1 200 OK\r\nContent-type: text/html\r\n\r\n&quot;;
+static const char http\_html\_hdr[] = &quot;HTTP/1.1 200 OK\r\nContent-type: text/html\r\n\r\n&quot;;
 
-staticconstchar http\_index\_html[] = &quot;\&lt;html\&gt;\&lt;head\&gt;
+static const char http\_index\_html[] = &quot;\&lt;html\&gt;\&lt;head\&gt;
 \&lt;title\&gt;Test\&lt;/title\&gt;\&lt;style\&gt;.clickme{background-color:
 #EEEEEE;padding: 8px 20px;text-decoration:none;font-weight:bold;
 border-radius:5px;cursor:pointer;}.danger{background-color:#FF0040;color:
@@ -88,7 +88,7 @@ it should contain the IP-Adress of the lwIP-host application\&lt;/p\&gt;\&lt;a
 href=\&quot;/identification\&quot; class=\&quot;clickme danger\&quot;\&gt;
 Get Test\&lt;/a\&gt;\&lt;/body\&gt;\&lt;/html\&gt;&quot;;   
 ```
-1.
+
 # 7. Module Tests<a name="mt"></a>
 
 This Section contains Tests, whether the Requirements raised by this module function according to the specifications. Further Descriptions of the Tests can be found in the System test plan.
