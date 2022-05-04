@@ -154,6 +154,19 @@ Now only the IP configuration is missing. For this the file "lwipcfg.h" is neede
   ``` 
 
 * Alternatively, the options under b can also be deactivated, i.e. set to 0. Then IP address, gateway and netmask must be specified manually.
-  * In this case, the command line (cmd) can be opened under Windows and the information can be retrieved with the command 'ipconfig /all'.
+  * In this case, the command line (cmd) can be opened under Windows and the information can be retrieved with the command 'ipconfig /all'.  
+    <img width="451" alt="Screenshot_4" src="https://user-images.githubusercontent.com/42350016/166748506-8a44d34c-9abe-462c-aae5-b6f7f1d5217c.png">
+    
+    These can be entered in the file "lwipopts.h" at the appropriate place separated by commas. An unused address of the network should be used as IP address. For example "192.168.178.60".
+
+    **Attention: "USE_DHCP" and "USE_AUTOIP" must be set to 0 in this case.**
+    ```c
+    #define USE_DHCP    0
+    #define USE_AUTOIP  0 
+
+    #define LWIP_PORT_INIT_IPADDR(addr)   IP4_ADDR((addr), 192,168,178,60)
+    #define LWIP_PORT_INIT_GW(addr)       IP4_ADDR((addr), 192,168,178,1)
+    #define LWIP_PORT_INIT_NETMASK(addr)  IP4_ADDR((addr), 255,255,255,0)
+    ```
 
 Now you should be able to use lwIP under Windows.
