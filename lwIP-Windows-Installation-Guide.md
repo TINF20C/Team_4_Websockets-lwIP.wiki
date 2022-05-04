@@ -19,8 +19,8 @@
 
 | Version| Date| Author | Comment |
 | :---: | :---: | :---: | :--: |
-| V0.1 | 09.04.2022 | Lucas Kaczynski | created, filled document |
-| V 1.0| 29.04.2022 | Lucas Kaczynski | Added table of contents | 
+| V0.1 | 09.04.2022 | Benjamin Esenwein | created, filled document |
+| V 1.0| 29.04.2022 | Benjamin Esenwein | Added table of contents | 
 
 ***
 
