@@ -21,8 +21,6 @@
     - [7.2 Module Testreport](#mt2)
   - [8. Summary](#su)
 
-
-1.
 # 1. Scope<a name="scope"></a>
 
 This documentation discusses the Graphical User Interface of the lwIP Server to the test the functionality of the restful API.
