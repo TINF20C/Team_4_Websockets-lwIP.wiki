@@ -20,7 +20,8 @@
 | Version| Date| Author | Comment |
 | :---: | :---: | :---: | :--: |
 | V0.1 | 09.04.2022 | Benjamin Esenwein | created, filled document |
-| V 1.0| 29.04.2022 | Benjamin Esenwein | Added table of contents | 
+| V1.0| 29.04.2022 | Benjamin Esenwein | Added table of contents |
+| V1.1|04.05.2022 | Benjamin Esenwein | Added code highlighting |
 
 ***
 
@@ -130,24 +131,29 @@ In order to run and debug lwip under Windows, the network settings must be chang
 
 For this the following should be inserted in the file "lwipopts.h" under the line 244: 
 
+```c
 /* --------- Disable Checksum -----------*/ 
 
-#define CHECKSUM_CHECK_IP 0 
+#define CHECKSUM_CHECK_IP   0 
 
-#define CHECKSUM_CHECK_UDP 0 
+#define CHECKSUM_CHECK_UDP  0 
 
-#define CHECKSUM_CHECK_TCP 0 
+#define CHECKSUM_CHECK_TCP  0 
 
-#define CHECKSUM_CHECK_ICMP 0 
+#define CHECKSUM_CHECK_ICMP 0
+```
 
 Now only the IP configuration is missing. For this the file "lwipcfg.h" is needed. This can be found in the same directory as "lwipopts.h". 
 
 * The line #define PACKET_LIB_ADAPTER_NR contains the ID of the network adapter. This ID can be set later. 
 
 * Furthermore DHCP and AUTOIP can be activated. This way lwip will automatically request the necessary information regarding IP address, gateway and netmask from the developer computer's network. <br />
- #define USE_DHCP 1 <br />
- #define USE_AUTOIP 1 
+  ```c
+  #define USE_DHCP   1
+  #define USE_AUTOIP 1
+  ``` 
 
-* Alternatively, the options under b can also be deactivated, i.e. set to 0. Then IP address, gateway and netmask must be specified manually. 
+* Alternatively, the options under b can also be deactivated, i.e. set to 0. Then IP address, gateway and netmask must be specified manually.
+  * In this case, the command line (cmd) can be opened under Windows and the information can be retrieved with the command 'ipconfig /all'.
 
 Now you should be able to use lwIP under Windows.
