@@ -100,14 +100,6 @@ if (buflen>=7 &&
 
         netconn_write(conn, http_index_html2, size - 1, NETCONN_NOCOPY);
     }
-
-[…]
-
-netconn\_write(conn, http\_html\_hdr2, sizeof(http\_html\_hdr2) – 1, NETCONN\_NOCOPY);
-
-netconn\_write(conn, http\_index\_html2, size - 1, NETCONN\_NOCOPY);
-
-}
 ```
 For a plain GET-Request to the default route the GUI page is returned as described in MOD Graphical User Interface (GUI).
 
