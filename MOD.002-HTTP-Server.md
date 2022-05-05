@@ -89,17 +89,17 @@ if (buflen>=7 &&
 
 	[…]
 
-	  char startBlock[] = "{ \"DeviceClass\": \"Windows PC\", \"Manufacturer\": \"lwIP - A Lightweight TCP/IP stack\"";
+	char startBlock[] = "{ \"DeviceClass\": \"Windows PC\", \"Manufacturer\": \"lwIP - A Lightweight TCP/IP stack\"";
         char ipBlock[] = ", \"IP-Adress\": ";
         char secondBlock[] = ",\"Model\": null, \"ProductCode\": null, \"HardwareRevision\" : 1, \"SoftwareRevision\" : \"2.1.0\", \"SerialNumber\" : null, \"ProductInstanceUri\" : \"https://savannah.nongnu.org/projects/lwip/\", \"applicationSpecificTag\" : null, \"geolocation\": null, \"sysUpTime\" : null";
         char endBlock[] = " }";
  
 	[…]
 
-  netconn_write(conn, http_html_hdr2, sizeof(http_html_hdr2) – 1,    NETCONN_NOCOPY);
+        netconn_write(conn, http_html_hdr2, sizeof(http_html_hdr2) – 1,    NETCONN_NOCOPY);
 
-  netconn_write(conn, http_index_html2, size - 1, NETCONN_NOCOPY);
-}
+        netconn_write(conn, http_index_html2, size - 1, NETCONN_NOCOPY);
+    }
 
 […]
 
