@@ -67,24 +67,21 @@ To test whether the Rest-API endpoint works and can return a correct JSON-Object
 The User Interface gets implemented with the httpserver-netcon.c file. Through this a high compatibility with the remaining lwIP code is achieved and further Improvements to the lwIP code base can be easier developed. The HTML Code is served using a static char array.
 ```
 
-static const char http\_html\_hdr[] = &quot;HTTP/1.1 200 OK\r\nContent-type: text/html\r\n\r\n&quot;;
+static const char http_html_hdr[] = "HTTP/1.1 200 OK\r\nContent-type: text/html\r\n\r\n";
 
-static const char http\_index\_html[] = &quot;\&lt;html\&gt;\&lt;head\&gt;
-\&lt;title\&gt;Test\&lt;/title\&gt;\&lt;style\&gt;.clickme{background-color:
-#EEEEEE;padding: 8px 20px;text-decoration:none;font-weight:bold;
-border-radius:5px;cursor:pointer;}.danger{background-color:#FF0040;color:
-#FFFFFF;}.danger:hover{background-color:#EB003B;color: #FFFFFF;}\&lt;
-/style\&gt;\&lt;/head\&gt;\&lt;body style=\&quot;background-color:#dfdfe2;
-\&quot;\&gt;_\&lt;img src=\&quot;https://static.wikia.nocookie.net/lwip/images/b/bc/Wiki.png/\&quot;
-\&gt;_\&lt;h1 style=\&quot;font-family:  
-&#39;Courier New&#39;\&quot;\&gt;lwIP Test Application\&lt;/h1\&gt;\&lt;
-p style=\&quot;background-color: #d0d0d5; font-family:&#39;Courier New&#39;;
-font-size: 20px;\&quot;\&gt;The following link goes to the /identification 
-endpoint to test GET-Request functionality of said endpoint. The Enpoint
-should return a json object containint Information. Among other things 
-it should contain the IP-Adress of the lwIP-host application\&lt;/p\&gt;\&lt;a
-href=\&quot;/identification\&quot; class=\&quot;clickme danger\&quot;\&gt;
-Get Test\&lt;/a\&gt;\&lt;/body\&gt;\&lt;/html\&gt;&quot;;   
+static const char http_index_html[] = "<html><head><title>Test</title><style>
+.clickme{background-color: #EEEEEE;padding: 8px 20px;text-decoration:none;
+font-weight:bold;border-radius:5px;cursor:pointer;}
+.danger{background-color:#FF0040;color: #FFFFFF;}.danger:hover{background-color:#EB003B;
+color: #FFFFFF;}</style></head><body style=\"background-color: #dfdfe2;
+\"><img src=\"https://static.wikia.nocookie.net/lwip/images/b/bc/Wiki.png/\">
+<h1 style=\"font-family:'Courier New'\">lwIP Test Application</h1>
+<p style=\"background-color: #d0d0d5; font-family:'Courier New'; 
+font-size: 20px;\">The following link goes to the /identification endpoint 
+to test GET-Request functionality of said endpoint. The Enpoint should 
+return a json object containint Information. Among other things it 
+should contain the IP-Adress of the lwIP-host application</p>
+<a href=\"/identification\" class=\"clickme danger\">Get Test</a></body></html>";
 ```
 
 # 7. Module Tests<a name="mt"></a>
