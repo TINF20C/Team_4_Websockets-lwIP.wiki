@@ -39,8 +39,8 @@ This module serves a website to the User, which can be used to communicate with 
 
 Following features have been implemented:
 
-- The user can issue a restful API request to &quot;\&lt;lwIP-adress\&gt;/identification&quot;, to which the server correctly responds in the JSON format.
-- A button exists on the demo website, that can forward the user to the “\<lwIP-adress\> /identification” endpoint.
+- The user can issue a restful API request to “\<lwIP-adress\>/identification”, to which the server correctly responds in the JSON format.
+- A button exists on the demo website, that can forward the user to the “\<lwIP-adress\>/identification” endpoint.
 
 ## 3.2 Requirements<a name="r"></a>
 
@@ -52,7 +52,7 @@ This module implements the following Project requirements: /NF10/, /F30/, /BUG40
 
 ## 3.3 Module Context<a name="mc"></a>
 
-This module provides the backend to send a basic website containing explanations and to send a JSON response containing information about the server. It achieves this by implementing two different routes to the API. The first route is the base route. It responsds to a get request made to the &quot;\&lt;lwIP-adress\&gt;&quot; of the server and responds with a simple HTML page. The second route responds to requests made to &quot;\&lt;lwIP-adress\&gt;/identification&quot; with said JSON. Both responses can easily be adapted by changing the char array in which they are defined.
+This module provides the backend to send a basic website containing explanations and to send a JSON response containing information about the server. It achieves this by implementing two different routes to the API. The first route is the base route. It responsds to a get request made to the “\<lwIP-adress\>” of the server and responds with a simple HTML page. The second route responds to requests made to “\<lwIP-adress\>/identification” with said JSON. Both responses can easily be adapted by changing the char array in which they are defined.
 
 # 4. Analysis<a name="analysis"></a>
 
