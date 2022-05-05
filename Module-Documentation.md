@@ -1,4 +1,4 @@
-# **MOD WebSocket Server**
+# **MOD Graphical User Interface (GUI)**
 
 | **Version** | **Date** | **Author** | **Comment** |
 | --- | --- | --- | --- |
