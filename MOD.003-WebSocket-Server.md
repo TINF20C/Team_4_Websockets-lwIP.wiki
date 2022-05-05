@@ -38,9 +38,9 @@ This module provides a Server, to which a connection can be established via WebS
 
 ## 3.2 Requirements<a name="r"></a>
 
-The following requierments were implemented through this module: /F10/, /F40/, /NF10/, /NF20/, /NF50/, [/BUG10/](../issues/10), [/BUG20/](../issues/11), [/BUG30/](../issues/12)
+The following requierments were implemented through this module: [/F10/](../wiki/SRS:-System-Requirements-Specification#fr1), [/F20/](../wiki/SRS:-System-Requirements-Specification#fr2), [/NF10/](../wiki/SRS:-System-Requirements-Specification#nfr1), [/NF20/](../wiki/SRS:-System-Requirements-Specification#nfr2), [/NF50/](../wiki/SRS:-System-Requirements-Specification#nfr5), [/BUG10/](../issues/10), [/BUG20/](../issues/11), [/BUG30/](../issues/12)
 
-**/NF10/, /BF10/**: This nonfunctional requirement tries to keep the additional code to a minimum to be as compatible as possible with embedded systems which tend to have limited resources. The implementation of lwIPs own BASE64 function, even after refactoring to make it usable, fulfills this requirement. While refactoring a [/BUG10/](../issues/10) arose which was fixed as described in the [/BUG10/](../issues/10) issue.
+**/NF10/, /BF10/**: This nonfunctional requirement tries to keep the additional code to a minimum to be as compatible as possible with embedded systems which tend to have limited resources. The implementation of lwIPs own BASE64 function, even after refactoring to make it usable, fulfills this requirement. While refactoring [/BUG10/](../issues/10) arose which was fixed as described in the [/BUG10/](../issues/10) issue.
 
 **/NF20/**: This nonfunctional requirement is about efficient code. And has been fulfilled by removing substantial amounts of overhead code as mentioned previously.
 
@@ -48,7 +48,7 @@ The following requierments were implemented through this module: /F10/, /F40/, /
 
 **/F10/, /BUG10/**: This functional requirement requires the refactoring of the BASE64 function provided by lwIP and the WebSocket patch as well as rewriting parts of the patch to suit the new BASE64 function. This requirement has been fulfilled after the [/BUG10/](../issues/10) had been resolved.
 
-**/F40/, /BUG20/**: This functional requirement is about the WebSocket server. The WebSocket server should be able to accept and correctly parse WebSocket requests. After the initial handshake it should be possible to exchange messages over this connection. However, WebSocket connections cannot be established due to the program running into an error as described in [/BUG20/](../issues/11).
+**/F20/, /BUG20/**: This functional requirement is about the WebSocket server. The WebSocket server should be able to accept and correctly parse WebSocket requests. After the initial handshake it should be possible to exchange messages over this connection. However, WebSocket connections cannot be established due to the program running into an error as described in [/BUG20/](../issues/11).
 
 ## 3.3 Module Context<a name="mc"></a>
 
