@@ -66,55 +66,40 @@ The HTTP-Server simply returns the JSON-Object when the correct endpoint is call
 
 The endpoints are implemented in the httpserver\_netconn.c file by reading out the buffer and determining the called endpoint from the GET-Request body. Note: an easy way to shorten the code used is by reducing the length of the endpoint to be called. While the IP-Address would be available in this context without getting it from the request itself the length is not provided and cannot be easily determined. Since a correctly formatted JSON-Object is the priority additional code had to be written to get the length of the IP-Address. In order to put the IP-Address into the JSON-Object it must be constructed from multiple char arrays. Depending on how the returned object is supposed to be structured, more or less individual arrays might have to be created and added together into the final object http\_index\_html2. For the corresponding header the content type was specified to application/json to specify that the returned objected is in the JSON format.
 ```c
-if (buflen\&gt;=7 &amp;&amp;
+if (buflen>=7 &&
+        buf[0]=='G' &&
+        buf[1]=='E' &&
+        buf[2]=='T' &&
+        buf[3]==' ' &&
+        buf[4]=='/' &&
+        buf[5]=='i' &&
+        buf[6]=='d' &&
+        buf[7]=='e' &&
+        buf[8]=='n' &&
+        buf[9]=='t' &&
+        buf[10]=='i' &&
+        buf[11]=='f' &&
+        buf[12]=='i' &&
+        buf[13]=='c' &&
+        buf[14]=='a' &&
+        buf[15]=='t' &&
+        buf[16]=='i' &&
+        buf[17]=='o' &&
+        buf[18]=='n') {
 
-buf[0]==&#39;G&#39; &amp;&amp;
+	[…]
 
-buf[1]==&#39;E&#39; &amp;&amp;
+	  char startBlock[] = "{ \"DeviceClass\": \"Windows PC\", \"Manufacturer\": \"lwIP - A Lightweight TCP/IP stack\"";
+        char ipBlock[] = ", \"IP-Adress\": ";
+        char secondBlock[] = ",\"Model\": null, \"ProductCode\": null, \"HardwareRevision\" : 1, \"SoftwareRevision\" : \"2.1.0\", \"SerialNumber\" : null, \"ProductInstanceUri\" : \"https://savannah.nongnu.org/projects/lwip/\", \"applicationSpecificTag\" : null, \"geolocation\": null, \"sysUpTime\" : null";
+        char endBlock[] = " }";
+ 
+	[…]
 
-buf[2]==&#39;T&#39; &amp;&amp;
+  netconn_write(conn, http_html_hdr2, sizeof(http_html_hdr2) – 1,    NETCONN_NOCOPY);
 
-buf[3]==&#39; &#39; &amp;&amp;
-
-buf[4]==&#39;/&#39; &amp;&amp;
-
-buf[5]==&#39;i&#39; &amp;&amp;
-
-buf[6]==&#39;d&#39; &amp;&amp;
-
-buf[7]==&#39;e&#39; &amp;&amp;
-
-buf[8]==&#39;n&#39; &amp;&amp;
-
-buf[9]==&#39;t&#39; &amp;&amp;
-
-buf[10]==&#39;i&#39; &amp;&amp;
-
-buf[11]==&#39;f&#39; &amp;&amp;
-
-buf[12]==&#39;i&#39; &amp;&amp;
-
-buf[13]==&#39;c&#39; &amp;&amp;
-
-buf[14]==&#39;a&#39; &amp;&amp;
-
-buf[15]==&#39;t&#39; &amp;&amp;
-
-buf[16]==&#39;i&#39; &amp;&amp;
-
-buf[17]==&#39;o&#39; &amp;&amp;
-
-buf[18]==&#39;n&#39;) {
-
-[…]
-
-char startBlock[] = &quot;{ \&quot;DeviceClass\&quot;: \&quot;Windows PC\&quot;, \&quot;Manufacturer\&quot;: \&quot;lwIP - A Lightweight TCP/IP stack\&quot;&quot;;
-
-char ipBlock[] = &quot;, \&quot;IP-Adress\&quot;: &quot;;
-
-char secondBlock[] = &quot;,\&quot;Model\&quot;: null, \&quot;ProductCode\&quot;: null, \&quot;HardwareRevision\&quot; : 1, \&quot;SoftwareRevision\&quot; : \&quot;2.1.0\&quot;, \&quot;SerialNumber\&quot; : null, \&quot;ProductInstanceUri\&quot; : \&quot;https://savannah.nongnu.org/projects/lwip/\&quot;, \&quot;applicationSpecificTag\&quot; : null, \&quot;geolocation\&quot;: null, \&quot;sysUpTime\&quot; : null&quot;;
-
-char endBlock[] = &quot; }&quot;;
+  netconn_write(conn, http_index_html2, size - 1, NETCONN_NOCOPY);
+}
 
 […]
 
