@@ -34,7 +34,7 @@ Furthermore, a demo server is to be designed and implemented in a virtual enviro
 
 For demonstration and testing purposes of the features, a GUI-based test client shall be designed and implemented.
 
-For development and testing purposes the newest version of lwIP must be installed and made to run on a windows system, due to a lack of embedded systems at our disposal to run it on. From there the Patch #9525 must be implemented with lwIP on a Windows system before the architectural deficiencies can be addressed. To make sure that lwIP and its patch #9525 still work afterwards several tests are supposed be designed to ensure working order.
+For development and testing purposes the newest version of lwIP must be installed and made to run on a windows system, due to a lack of embedded systems at our disposal to run it on. From there the Patch #9525 must be implemented with lwIP on a Windows system before the architectural deficiencies can be addressed. To make sure that lwIP and its patch #9525 still work afterwards, several tests are supposed be designed to ensure working order.
 
 # 2. Use Case <a name="uc"></a>
 
@@ -46,7 +46,7 @@ For development and testing purposes the newest version of lwIP must be installe
 | **System Boundary:**   | lwIP allows the hardware to use TCP/IP. |
 | **Precondition:**   | The user can find and download lwIP via a conventional Internet browser. Setting up the software is adequately documented, and users can do it themselves. |
 | **Postcondition on success:**   | lwIP is executable on the CPU of the user. |
-| **Beteiligte Nutzer:**   | Role name: CPU developer |
+| **Involved Users:**   | Role name: CPU developer |
 | **Triggering Event:**   | Developer gets the order, has own ambitions to extend the CPU with TCP/IP functionalities. |
 
 ## 2.2. /UC.002/ <a name="uc2"></a>
@@ -57,7 +57,7 @@ For development and testing purposes the newest version of lwIP must be installe
 | **System Boundary:**   | lwIP allows the hardware to use TCP/IP. |
 | **Precondition:**   | The user can find and download lwIP via a conventional Internet browser. Setting up the software is adequately documented, and users can do it themselves. |
 | **Postcondition on success:**   | lwIP is executable on the user&#39;s microcontroller. |
-| **Beteiligte Nutzer:**   | Role name: Hobby developer |
+| **Involved Users:**   | Role name: Hobby developer |
 | **Triggering Event:**   | Developer gets the order, has own ambitions to extend the microcontroller with TCP/IP functionalities. |
 
 # 3. Non-functional requirements <a name="nfr"><a>
@@ -80,7 +80,7 @@ If all architectural problems with patch #9525 can be resolved, we will submit o
 
 ## 3.5. /NF50/Executable Program <a name="nfr5"><a>
 
-At the end of the project it should be possible to use lwIP with patch #9525 as an easy to execute Program to simplify grading.
+At the end of the project, it should be possible to use lwIP with patch #9525 as an easy to execute Program to simplify grading.
 
 # 4. Functional Requirements <a name="fr"><a>
 
@@ -103,7 +103,7 @@ A http webserver may have to be implemented to enable testing of WebSocket funct
 
 # 5. Product data <a name="pd"></a>
 
-From a hardware point of view lwIP requires no more than tens of kilobytes of free RAM and roughly 40 kilobytes of code ROM[2]. It&#39;s small size and memory usage is the main feature of the software and code has to be written accordingly to ensure this remains true.
+From a hardware point of view lwIP requires no more than tens of kilobytes of free RAM and roughly 40 kilobytes of code ROM[2]. It&#39;s small size and memory usage is the main feature of the software and code must be written accordingly to ensure this remains true.
 
 # 6. Bug fixes <a name="bugfixes"></a>
 [/BUG10/Refactoring of lwIP base64 function for usage in the websocket patch ](../issues/10)   
