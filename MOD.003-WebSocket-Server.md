@@ -60,7 +60,7 @@ The WebSocket server must have the ability to receive incoming connection reques
 
 # 5. Design<a name="d"></a>
 
-![](RackMultipart20220505-1-8aet3q_html_7a7057b4244c3c71.png)
+![image](https://user-images.githubusercontent.com/47244435/166966716-0a4f06cc-e87c-4290-8ee4-27ee0dc6952d.png)
 
 # 6. Implementation<a name="implementation"></a>
 
