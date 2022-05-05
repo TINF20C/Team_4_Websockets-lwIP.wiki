@@ -1,11 +1,3 @@
-# **MOD.002 HTTP-Server**
-
-| **Version** | **Date** | **Author** | **Comment** |
-| --- | --- | --- | --- |
-| 0.1 | 29.04.2021 | Maximilian Meier | created |
-| 0.9 | 02.05.2021 | Maximilian Meier | Filled in details |
-| 1.0 | 04.05.2022 | Maximilian Meier | Finalized document |
-
 # Table of contents
  - [1. Scope](#scope)
  - [2. Abbreviations](#ab)
@@ -20,6 +12,12 @@
     - [7.1 Module Testplan](#mt1)
     - [7.2 Module Testreport](#mt2)
   - [8. Summary](#su)
+
+| **Version** | **Date** | **Author** | **Comment** |
+| --- | --- | --- | --- |
+| 0.1 | 29.04.2021 | Maximilian Meier | created |
+| 0.9 | 02.05.2021 | Maximilian Meier | Filled in details |
+| 1.0 | 04.05.2022 | Maximilian Meier | Finalized document |
 
 # 1. Scope<a name="scope"></a>
 
