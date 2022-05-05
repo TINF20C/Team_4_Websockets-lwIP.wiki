@@ -56,7 +56,7 @@ This module provides a simple Graphical User Interface to explain how to get a J
 
 # 4. Analysis<a name="analysis"></a>
 
-To test whether the Rest-API endpoint works and can return a correct JSON-Object a simple GUI must be created which both explains what a user should do as well as what is supposed to happen to pass the test. To achieve this the page needs little more than a text paragraph explaining what the user is supposed to do and the expected outcome and a simple way to start the test.
+To test whether the restful API endpoint works and can return a correct JSON-Object a simple GUI must be created which both explains what a user should do as well as what is supposed to happen to pass the test. To achieve this the page needs little more than a text paragraph explaining what the user is supposed to do and the expected outcome and a simple way to start the test.
 
 # 5. Design<a name="d"></a>
 
