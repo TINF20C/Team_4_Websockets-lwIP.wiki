@@ -23,7 +23,7 @@
 
 # 1. Scope<a name="scope"></a>
 
-This documentation discusses the Graphical User Interface of the lwIP Server to the test the functionality of the restful API.
+This documentation discusses the Graphical User Interface of the lwIP Server to test the functionality of the restful API.
 
 # 2. Abbreviations<a name="ab"></a>
 
