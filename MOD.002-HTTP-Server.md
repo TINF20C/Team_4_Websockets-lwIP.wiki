@@ -44,11 +44,11 @@ Following features have been implemented:
 
 ## 3.2 Requirements<a name="r"></a>
 
-This module implements the following Project requirements: /NF10/, /F30/, [/BUG40/](../issues/14), [/BUG50/](../issues/15) .
+This module implements the following Project requirements: [/NF10/](../wiki/SRS:-System-Requirements-Specification#nfr1), [/F40/]((../wiki/SRS:-System-Requirements-Specification#fr4), [/BUG40/](../issues/14), [/BUG50/](../issues/15) .
 
 **/NF10/, /BUG50/**: For this nonfunctional requirement to be met the additional code must be kept to a minimum. This requirement has been met.
 
-**/F30/, /BUG40/**: This functional requirement is about the test client. The backend of which has been implemented by this Module. An API Endpoint which when called returns a JSON-Object with information including the IP-Address of the Server which provides the endpoint.
+**/F40/, /BUG40/**: This functional requirement is about the test client. The backend of which has been implemented by this Module in the form of an HTTP-Server. An API Endpoint which when called returns a JSON-Object with information including the IP-Address of the Server which provides the endpoint.
 
 ## 3.3 Module Context<a name="mc"></a>
 
