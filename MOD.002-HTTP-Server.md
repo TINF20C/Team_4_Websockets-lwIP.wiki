@@ -44,11 +44,11 @@ Following features have been implemented:
 
 ## 3.2 Requirements<a name="r"></a>
 
-This module implements the following Project requirements: /NF10/, /F30/, /BUG40/, /BUG50/.
+This module implements the following Project requirements: /NF10/, /F30/, [/BUG40/](../issues/14), [/BUG50/](../issues/15) .
 
-/NF10/, /BUG50/: For this nonfunctional requirement to be met the additional code must be kept to a minimum. This requirement has been met.
+**/NF10/, /BUG50/**: For this nonfunctional requirement to be met the additional code must be kept to a minimum. This requirement has been met.
 
-/F30/, /BUG40/: This functional requirement is about the test client. The backend of which has been implemented by this Module. An API Endpoint which when called returns a JSON-Object with information including the IP-Address of the Server which provides the endpoint.
+**/F30/, /BUG40/**: This functional requirement is about the test client. The backend of which has been implemented by this Module. An API Endpoint which when called returns a JSON-Object with information including the IP-Address of the Server which provides the endpoint.
 
 ## 3.3 Module Context<a name="mc"></a>
 
@@ -127,4 +127,4 @@ This Section contains Tests, whether the Requirements raised by this module func
 
 # 8. Summary<a name="su"></a>
 
-This module was successfully implemented with all requirements. It is now possible to start LwIP with a basic API. The API provides a root route, which responds with a basic website, and the &quot;/identification&quot; route, which responds with Information about the Server in JSON format.
+This module was successfully implemented with all requirements. It is now possible to start LwIP with a basic API. The API provides a root route, which responds with a basic website, and the "/identification" route, which responds with Information about the Server in JSON format.
