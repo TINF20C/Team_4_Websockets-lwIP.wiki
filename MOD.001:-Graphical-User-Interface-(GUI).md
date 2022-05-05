@@ -44,11 +44,11 @@ Following Features have been implemented:
 
 ## 3.2 Requirements<a name="r"></a>
 
-This module implements the following Project requirements: [/NF10/](../wiki/SRS:-System-Requirements-Specification#nfr1), /F30/.
+This module implements the following Project requirements: [/NF10/](../wiki/SRS:-System-Requirements-Specification#nfr1), [/F30/](../wiki/SRS:-System-Requirements-Specification#fr3).
 
 **/NF10/**: For this nonfunctional requirement to be met the additional code must be kept to a minimum. This requirement has been met. The design was kept minimal while also being clear, concise and demonstrating the possibility of having a much more stylized.
 
-**/F30/**: Both requirements are based on the User Interface of the Testclient. The Testclient enables the user to interact with the restful API-Endpoints to receive data from the Server.
+**/F30/**: This requirement is based on the User Interface of the Testclient. The Testclient enables the user to interact with the API-Endpoints to receive data from the Server. This requirement has been implemented. 
 
 ## 3.3 Module Context<a name="mc"></a>
 
