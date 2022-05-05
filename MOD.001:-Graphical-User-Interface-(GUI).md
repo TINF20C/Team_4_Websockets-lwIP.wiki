@@ -39,8 +39,8 @@ This module serves a website to the User, which can be used to communicate with 
 
 Following Features have been implemented:
 
-- The user is able to issue a restful API request to &quot;\&lt;lwIP-adress\&gt;/identification&quot;, which the server correctly recognizes.
-- A button exists on the demo website, that can forward the user to the &quot;\&lt;lwIP-adress\&gt; /identification&quot; endpoint.
+- The user is able to issue a restful API request to “\<lwIP-adress\>/identification”, which the server correctly recognizes.
+- A button exists on the demo website, that can forward the user to the “\<lwIP-adress\>/identification” endpoint.
 
 ## 3.2 Requirements<a name="r"></a>
 
