@@ -44,7 +44,7 @@ Following features have been implemented:
 
 ## 3.2 Requirements<a name="r"></a>
 
-This module implements the following Project requirements: [/NF10/](../wiki/SRS:-System-Requirements-Specification#nfr1), [/F40/]((../wiki/SRS:-System-Requirements-Specification#fr4), [/BUG40/](../issues/14), [/BUG50/](../issues/15) .
+This module implements the following Project requirements: [/NF10/](../wiki/SRS:-System-Requirements-Specification#nfr1), [/F40/](../wiki/SRS:-System-Requirements-Specification#fr4), [/BUG40/](../issues/14), [/BUG50/](../issues/15) .
 
 **/NF10/, /BUG50/**: For this nonfunctional requirement to be met the additional code must be kept to a minimum. This requirement has been met.
 
