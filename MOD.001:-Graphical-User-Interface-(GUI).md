@@ -44,7 +44,7 @@ Following Features have been implemented:
 
 ## 3.2 Requirements<a name="r"></a>
 
-This module implements the following Project requirements: [/NF10/](wiki/SRS:-System-Requirements-Specification#nfr1), /F30/.
+This module implements the following Project requirements: [/NF10/](../wiki/SRS:-System-Requirements-Specification#nfr1), /F30/.
 
 **/NF10/**: For this nonfunctional requirement to be met the additional code must be kept to a minimum. This requirement has been met. The design was kept minimal while also being clear, concise and demonstrating the possibility of having a much more stylized.
 
