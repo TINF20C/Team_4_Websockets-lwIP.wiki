@@ -77,17 +77,22 @@ This Section contains Tests, whether the Requirements raised by this module func
 
 | **Test-ID** | **Req. - ID** | **Functionality** |
 | --- | --- | --- |
-| 1 | LF30: Connect to the WebSocket | This test verifies that the Testclient is able to connect to the WebSocket. |
-| 2 | LF40: Message the Server | This test case verifies that a message sent to the server will be echoed back by it. |
-| 3 | LF50: Disconnect from Websocket | This test case verifies that the Testclient can destroy an existing connection. |
+| 1 | LF10: Choose the correct network adapter | Checks if lwIP starts correctly after choosing the correct network adapter. |
+| 2 | LF20: Choose the wrong network adapter | Checks if lwIP fails noisy after choosing a wrong network adapter. |
+| 3 | LF30: Connect to the WebSocket | This test verifies that the Testclient is able to connect to the WebSocket. |
+| 4 | LF40: Message the Server | This test case verifies that a message sent to the server will be echoed back by it. |
+| 5 | LF50: Disconnect from Websocket | This test case verifies that the Testclient can destroy an existing connection. |
+
 
 ## 7.2. Module Testreport<a name="mt2"></a>
 
 | **Test-ID** | **PASS / FAIL** | **When failed: Observation** | **Tester** |
 | --- | --- | --- | --- |
-| 1 | FAIL | Couldn&#39;t be tested – no implementation of WebSocket&#39;s / Testclient | Y. Plaschko |
-| 2 | FAIL | Couldn&#39;t be tested – no implementation of WebSocket&#39;s / Testclient | Y. Plaschko |
+| 1 | PASS | - | Y. Plaschko |
+| 2 | PASS | - | Y. Plaschko |
 | 3 | FAIL | Couldn&#39;t be tested – no implementation of WebSocket&#39;s / Testclient | Y. Plaschko |
+| 4 | FAIL | Couldn&#39;t be tested – no implementation of WebSocket&#39;s / Testclient | Y. Plaschko |
+| 5 | FAIL | Couldn&#39;t be tested – no implementation of WebSocket&#39;s / Testclient | Y. Plaschko |
 
 # 8. Summary<a name="su"></a>
 
