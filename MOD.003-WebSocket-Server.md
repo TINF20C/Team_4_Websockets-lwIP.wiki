@@ -40,7 +40,7 @@ This module provides a Server, to which a connection can be established via WebS
 
 The following requierments were implemented through this module: /F10/, /F40/, /NF10/, /NF20/, /NF50/, [/BUG10/](../issues/10), [/BUG20/](../issues/11), [/BUG30/](../issues/12)
 
-/NF10/, /BF10/: This nonfunctional requirement tries to keep the additional code to a minimum to be as compatible as possible with embedded systems which tend to have limited resources. The implementation of lwIPs own BASE64 function, even after refactoring to make it usable, fulfills this requirement. While refactoring a [/BUG10/](../issues/10) arose which was fixed as described in the [/BUG10/](../issues/10) issue.
+**/NF10/, /BF10/**: This nonfunctional requirement tries to keep the additional code to a minimum to be as compatible as possible with embedded systems which tend to have limited resources. The implementation of lwIPs own BASE64 function, even after refactoring to make it usable, fulfills this requirement. While refactoring a [/BUG10/](../issues/10) arose which was fixed as described in the [/BUG10/](../issues/10) issue.
 
 /NF20/: This nonfunctional requirement is about efficient code. And has been fulfilled by removing substantial amounts of overhead code as mentioned previously.
 
