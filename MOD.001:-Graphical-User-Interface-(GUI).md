@@ -92,9 +92,7 @@ This Section contains Tests, whether the Requirements raised by this module func
 
 | **Test-ID** | **Req. - ID** | **Functionality** |
 | --- | --- | --- |
-| 1 | LF10: Connect to the WebSocket | This test verifies that the Testclient is able to connect to the WebSocket. |
-| 2 | LF20: Message the Server | This test case verifies that a message sent to the server will be echoed back by it. |
-| 3 | LF30: Disconnect from WebSocket | This test case verifies that the Testclient can destroy an existing connection. |
+| 1 | LF90: Call API /identification from root | The test case verifies whether a click on the link redirects to displays information about the Server. |
 
 ## 7.2. Module Testreport<a name="mt2"></a>
 
