@@ -173,7 +173,7 @@ No budget is needed for the tests, as they are all performed by hand.
 <br />
 <br />
 
-### 11.1.4 \<TC-001-004\> (Message the Server)><a name="tc004"></a>
+### 11.1.4 \<TC-001-004\> (Message the Server)<a name="tc004"></a>
 
 | **Testcase ID:** | TC-001-004 |
 | --- | --- |
