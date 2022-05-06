@@ -101,7 +101,7 @@ No budget is needed for the tests, as they are all performed by hand.
 
 [[1] SRS TINF20C Websockets with LwIP](https://github.com/TINF20C/Team_4_Websockets-lwIP/wiki/SRS:-System-Requirements-Specification)
 
-# 9. Appendix: Testcases<a name="at"></a>
+# 11. Appendix: Testcases<a name="at"></a>
 
 ## 11.1 Testsuite \<TS-001 WebSocket with its Testclient\><a name="ts"></a>
 
