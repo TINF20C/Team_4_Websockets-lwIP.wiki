@@ -20,6 +20,7 @@
 | 0.1 | 29.04.2021 | Yannis Plaschko | created |
 | 0.9 | 02.05.2021 | Yannis Plaschko | Filled in details |
 | 1.0 | 04.05.2022 | Yannis Plaschko | Finalized document |
+| 1.1 | 05.05.2022 | Yannis Plaschko | Document format fix |
 
 # 1. Scope<a name="scope"></a>
 
