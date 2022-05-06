@@ -111,10 +111,10 @@ This Section contains Tests, whether the Requirements raised by this module func
 
 | **Test-ID** | **Req. - ID** | **Functionality** |
 | --- | --- | --- |
-| 1 | LF40: Call API root | This test verifies that calling the Root Endpoint returns a sample website |
-| 2 | LF50: Call API /something | This test case verifies that calling an undefined Endpoint results in an error Message |
-| 3 | LF60: Call API /identification directly | This test case verifies that a direct call displays information about the Server. |
-| 4 | LF70: Call API /identification from root | The test case verifies whether a click on the link redirects to displays information about the Server. |
+| 1 | LF60: Call API root | This test verifies that calling the Root Endpoint returns a sample website |
+| 2 | LF70: Call API /something | This test case verifies that calling an undefined Endpoint results in an error Message |
+| 3 | LF80: Call API /identification directly | This test case verifies that a direct call displays information about the Server. |
+| 4 | LF90: Call API /identification from root | The test case verifies whether a click on the link redirects to displays information about the Server. |
 
 ## 7.2. Module Testreport<a name="mt2"></a>
 
