@@ -56,7 +56,7 @@ The following equipment must be available for testing:
 
 # 6. Testcases<a name="tc"></a>
 
-## 6.1 Testsuite \<TS-001 WebSocket with its Testclient\><a name="ts"></a>
+## 6.1 Testsuite \<TS-001 WebSocket with its Testclient\><a name="ts1"></a>
 
 ### 6.1.1 \<TC-001-001\> (Choose the correct network adapter)<a name="tc001"></a>
 
