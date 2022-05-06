@@ -77,6 +77,8 @@ The following equipment must be available for testing:
 | Date | 05.05.2022 |
 | Testcase Result | Pass |
 
+<br />
+<br />
 
 ### 6.1.2 \<TC-001-002\> (Choose the wrong network adapter)<a name="tc002"></a>
 
@@ -96,6 +98,9 @@ The following equipment must be available for testing:
 | --- | --- |
 | Date | 05.05.2022 |
 | Testcase Result | Pass |
+
+<br />
+<br />
 
 ### 6.1.3 \<TC-001-003\> (Connect to the WebSocket)<a name="tc003"></a>
 
@@ -117,6 +122,9 @@ The following equipment must be available for testing:
 | Date | 05.05.2022 |
 | Testcase Result | Fail |
 
+<br />
+<br />
+
 ### 6.1.4 \<TC-001-004\> (Message the Server)<a name="tc004"></a>
 
 | **Testcase ID** | **TC-001-004** |
@@ -136,6 +144,9 @@ The following equipment must be available for testing:
 | Date | 05.05.2022 |
 | Testcase Result | Fail |
 
+<br />
+<br />
+
 ### 6.1.5 \<TC-001-005\> (Disconnect from WebSocket)><a name="tc005"></a>
 
 | **Testcase ID** | **TC-001-005** |
@@ -151,10 +162,12 @@ The following equipment must be available for testing:
 | **2** | Click on the &quot;Disconnect&quot; button  | The Testclient disconnects from the WebSocket and shows the message &quot;Successfully disconnected&quot;  | - |
 
 | Tester | Yannis Plaschko |
+| --- | --- |
 | Date | 05.05.2022 |
 | Testcase Result | Fail |
-|
- |
+
+<br />
+<br />
 
 ## 6.2 Testsuite \<TS-002 API\><a name="ts2"></a>
 
@@ -165,17 +178,20 @@ The following equipment must be available for testing:
 | **Testcase Name** | Call API Root ** **   |
 | **Req.-ID** | LF60  |
 | **Description** | This test case verifies that calling the Root Endpoint returns a sample website.  |
-| **Test Steps** |
+
+| **Test Steps** | | | |
+| --- | --- | --- | --- |
 | **Step** | Action | Expected Result | Actual Result |
 | **1** | Run the LwIP HttpServer  | Application starts without problems.  | Application starts without problems.  |
 | **2** | Open the Browser and type the IP of the Server in the Search bar and hit enter  | A Site should become visible with the Headline &quot;LwIP Test Application&quot;, a Text block and a link to &quot;/identification&quot;  | A Site becomes visible with the Headline &quot;LwIP Test Application&quot;, a Text block and a link to &quot;/identification&quot;  |
-|
- |
+
 | Tester | Yannis Plaschko |
+| --- | --- |
 | Date | 05.05.2022 |
 | Testcase Result | Pass |
-|
- |
+
+<br />
+<br />
 
 ### 6.2.2 \<TC-002-001\> (Call API Root)><a name="tc007"></a>
 
@@ -184,17 +200,20 @@ The following equipment must be available for testing:
 | **Testcase Name** | Call API /something  |
 | **Req.-ID** | LF70  |
 | **Description** | This test case verifies that calling a not existing endpoint results in the display of an error message.  |
-| **Test Steps** |
+
+| **Test Steps** | | | |
+| --- | --- | --- | --- |
 | **Step** | Action | Expected Result | Actual Result |
 | **1** | Run the LwIP HttpServer  | Application starts without problems.  | Application starts without problems.  |
 | **2** | Open the Browser and type the IP of the Server in the Search bar plus &quot;/something&quot; and hit enter  | The Browser should display an error Message depending on the used Browser.   | The Browser displays a error Message |
-|
- |
+
 | Tester | Yannis Plaschko |
+| --- | --- |
 | Date | 05.05.2022 |
 | Testcase Result | Pass |
-|
- |
+
+<br />
+<br />
 
 ### 6.2.3 \<TC-002-003\> (Call API /identification directly)><a name="tc008"></a>
 
@@ -203,18 +222,20 @@ The following equipment must be available for testing:
 | **Testcase Name** | Call API /identification directly  |
 | **Req.-ID** | LF80 |
 | **Description** | This test case verifies whether a direct call displays information about the Server.  |
-| **Test Steps** |
+
+| **Test Steps** | | | |
+| --- | --- | --- | --- |
 | **Step** | Action | Expected Result | Actual Result |
 | **1** | Run the LwIP HttpServer   | Application starts without problems.  | Application starts without problems.  |
-| **2** | Open the Browser and type the IP of the Server in the Search bar plus &quot;/identification&quot; and hit enter  | The Browser should display the information about the server in JSON.
- | The Browser displays the information about the server in JSON.   |
-|
- |
+| **2** | Open the Browser and type the IP of the Server in the Search bar plus &quot;/identification&quot; and hit enter  | The Browser should display the information about the server in JSON.| The Browser displays the information about the server in JSON.   |
+
 | Tester | Yannis Plaschko |
+| --- | --- |
 | Date | 05.05.2022 |
 | Testcase Result | Pass |
-|
- |
+
+<br />
+<br />
 
 ### 6.2.4 \<TC-002-004\> (Call API /identification from root)><a name="tc009"></a>
 
@@ -223,17 +244,15 @@ The following equipment must be available for testing:
 | **Testcase Name** | Call API /identification from root |
 | **Req.-ID** | LF60, LF90  |
 | **Description** | This test case verifies whether a click on the link redirects to displays information about the Server.  |
-| **Test Steps** |
+
+| **Test Steps** | | | |
+| --- | --- | --- | --- |
 | **Step** | Action | Expected Result | Actual Result |
 | **1** | Run the LwIP HttpServer  | Application starts without problems.  | Application starts without problems.  |
-|
- | Open the Browser and type the IP of the Server in the Search and hit enter   | A Site should become visible with the Headline &quot;LwIP Test Application&quot;, a Text block and a link to &quot;/identification&quot;  | A Site becomes visible with the Headline &quot;LwIP Test Application&quot;, a Text block and a link to &quot;/identification&quot;  |
-|
- | Click on the Link  | The Browser should display the information about the server in JSON.   | The Browser displays the information about the server in JSON.   |
-|
- |
+| | Open the Browser and type the IP of the Server in the Search and hit enter   | A Site should become visible with the Headline &quot;LwIP Test Application&quot;, a Text block and a link to &quot;/identification&quot; | A Site becomes visible with the Headline &quot;LwIP Test Application&quot;, a Text block and a link to &quot;/identification&quot;  |
+| | Click on the Link  | The Browser should display the information about the server in JSON.   | The Browser displays the information about the server in JSON. |
+
 | Tester | Yannis Plaschko |
+| --- | --- |
 | Date | 05.05.2022 |
 | Testcase Result | Pass |
-|
- |
