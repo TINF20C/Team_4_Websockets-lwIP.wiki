@@ -66,7 +66,7 @@ The following equipment must be available for testing:
 | **Req.-ID** | LF10 |
 | **Description** | This test case verifies that lwIP starts correctly after choosing the correct network adapter.  |
 
-| **Test Steps** | | | |
+| **Test Steps:** | | | |
 | --- | --- | --- | --- |
 | **Step** | Action | Expected Result | Actual Result |
 | **1** | Run lwIP.exe  | Application starts without problems.  | Application starts without problems.  |
@@ -88,7 +88,7 @@ The following equipment must be available for testing:
 | **Req.-ID** | LF20 |
 | **Description** | This test case verifies that lwIP fails noisy after choosing a wrong network adapter.  |
 
-| **Test Steps** | | | |
+| **Test Steps:** | | | |
 | --- | --- | --- | --- |
 | **Step** | Action | Expected Result | Actual Result |
 | **1** | Run lwIP.exe  | Application starts without problems.  | Application starts without problems.  |
@@ -133,7 +133,7 @@ The following equipment must be available for testing:
 | **Req.-ID** | LF30, LF40  |
 | **Description** | This test case verifies that a message sent to the server will be echoed back by it.  |
 
-| **Test Steps** | | | |
+| **Test Steps:** | | | |
 | --- | --- | --- | --- |
 | **Step** | Action | Expected Result | Actual Result |
 | **1** | Connect the Testclient to a running WebSocket  | Application starts without problems.  | Since there is no Testclient it can&#39;t be started |
@@ -155,7 +155,7 @@ The following equipment must be available for testing:
 | **Req.-ID** | LF30, LF40, LF50  |
 | **Description** | This test case verifies that the Testclient can destroy an existing connection. |
 
-| **Test Steps** | | | |
+| **Test Steps:** | | | |
 | --- | --- | --- | --- |
 | **Step** | Action | Expected Result | Actual Result |
 | **1** | Connect the Testclient to a running WebSocket  | Application starts without problems.  | Since there is no Testclient it can&#39;t be started |
@@ -179,7 +179,7 @@ The following equipment must be available for testing:
 | **Req.-ID** | LF60  |
 | **Description** | This test case verifies that calling the Root Endpoint returns a sample website.  |
 
-| **Test Steps** | | | |
+| **Test Steps:** | | | |
 | --- | --- | --- | --- |
 | **Step** | Action | Expected Result | Actual Result |
 | **1** | Run the LwIP HttpServer  | Application starts without problems.  | Application starts without problems.  |
@@ -201,7 +201,7 @@ The following equipment must be available for testing:
 | **Req.-ID** | LF70  |
 | **Description** | This test case verifies that calling a not existing endpoint results in the display of an error message.  |
 
-| **Test Steps** | | | |
+| **Test Steps:** | | | |
 | --- | --- | --- | --- |
 | **Step** | Action | Expected Result | Actual Result |
 | **1** | Run the LwIP HttpServer  | Application starts without problems.  | Application starts without problems.  |
@@ -223,7 +223,7 @@ The following equipment must be available for testing:
 | **Req.-ID** | LF80 |
 | **Description** | This test case verifies whether a direct call displays information about the Server.  |
 
-| **Test Steps** | | | |
+| **Test Steps:** | | | |
 | --- | --- | --- | --- |
 | **Step** | Action | Expected Result | Actual Result |
 | **1** | Run the LwIP HttpServer   | Application starts without problems.  | Application starts without problems.  |
@@ -245,7 +245,7 @@ The following equipment must be available for testing:
 | **Req.-ID** | LF60, LF90  |
 | **Description** | This test case verifies whether a click on the link redirects to displays information about the Server.  |
 
-| **Test Steps** | | | |
+| **Test Steps:** | | | |
 | --- | --- | --- | --- |
 | **Step** | Action | Expected Result | Actual Result |
 | **1** | Run the LwIP HttpServer  | Application starts without problems.  | Application starts without problems.  |
